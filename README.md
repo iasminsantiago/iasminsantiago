@@ -1,21 +1,47 @@
-## 🚀 About Me (EN)
+# Hi there, I'm Iasmin Santiago 👋
 
-Hi! I'm Iasmin Santiago, a Chemical Engineering graduate, computer science major focused on **data, AI and analytics engineering**.
+Analytics & Data Engineer focused on **modern Lakehouse architectures, data pipelines, and AI/GenAI solutions**. I specialize in bridging infrastructure and business value using **Databricks, Delta Lake, PySpark, SQL, dbt, and Power BI**, transforming raw data into reliable, production-ready assets.
 
-I work with **Python, SQL and Power BI** to structure, transform, and analyze data, turning it into reliable information for decision-making.
-
-I also bring a solid **software development background** (Java, Spring Boot, APIs, and databases), which helps me understand how data is generated, moved, and consumed across systems, from user interaction to backend logic and data flow.
-
-Currently, I'm deepening my skills in **data pipelines, Databricks, data modeling and analytics and machine learning**, building on my backend experience to create reliable and well-structured solutions.
+I also bring a strong foundation in **software engineering & backend development** (Python, Java, Spring Boot, APIs), which gives me a deep understanding of how data flows from source systems to analytical platforms and AI applications (such as RAG systems).
 
 ---
 
-## 🚀 Sobre mim (PT-BR)
+### 💻 Back-End & Software Engineering Focus
 
-Olá! Sou Iasmin Santiago, formada em Engenharia Química e estudante de Ciência da Computação com foco em **engenharia de dados, IA e analytics**.
+* **System Integration:** Understanding of the complete data lifecycle—from source database design and backend application logic to analytical pipelines and downstream consumption.
+* **APIs & Development:** Experience building robust backend solutions and CRUD APIs using **Java, Spring Boot, and Python**, ensuring clean architecture, proper type hinting, and maintainable code.
+* **Reliability & Automation:** Applying software engineering best practices to data engineering, including version control (Git), automated deployments (CI/CD), and infrastructure management.
 
-Trabalho com **Python, SQL, e Power BI** para estruturar, transformar e analisar dados, transformando-os em informação confiável para apoiar decisões.
+---
 
-Também tenho uma **base sólida em desenvolvimento de software** (Java, Spring Boot, APIs e bancos de dados), o que me ajuda a entender como os dados são gerados, movimentados e consumidos entre sistemas, da interação do usuário até a lógica de backend e o fluxo de dados.
+### 🛠️ Core Stack & Technologies
 
-Atualmente, estou aprofundando minhas habilidades em **pipelines de dados, Databricks, modelagem de dados e analytics e machine learning**, aproveitando minha experiência em backend para construir soluções confiáveis e bem estruturadas.
+* **Data Engineering & Lakehouse:** Databricks, Delta Lake, PySpark, Snowflake, dbt, Airflow, ETL/ELT pipelines.
+* **Languages & Databases:** Python, SQL, Java (Spring Boot, Maven, H2), PostgreSQL, MySQL.
+* **BI & Analytics:** Power BI, Data Modeling (Dimensional Modeling / Star Schema).
+* **AI & GenAI:** Large Language Models (LLMs), RAG (Retrieval-Augmented Generation), LangChain/MCPs.
+* **DevOps & Tools:** Git, GitHub, GitHub Actions, Docker, VS Code, Linux.
+
+---
+
+### 🏆 Certifications
+
+* **Databricks Certified Data Engineer Associate**
+* **Databricks Certified Data Analyst Associate**
+* **Claude Certified Associate**
+
+---
+
+### 🚀 Featured Project: LH Nautical Lakehouse Platform
+* End-to-end data platform built on **Databricks and Delta Lake**, featuring multi-hop architecture (Bronze, Silver, Gold), dbt transformations, predictive modeling, and an integrated RAG chatbot for automated insights.
+* [Check the repository](https://github.com/iasminsantiago/lh-nautical-lakehouse-platform)
+
+---
+
+### 🌐 Sobre mim (PT-BR)
+
+Olá! Sou **Iasmin Santiago**, Engenheira de Dados e Analytics focada em **arquiteturas Lakehouse modernas, pipelines de dados e soluções de IA/GenAI**. 
+
+Possuo sólida base em **engenharia de software e desenvolvimento backend** (Python, Java, Spring Boot, APIs), o que me proporciona uma visão profunda de como os dados fluem desde os sistemas de origem até plataformas analíticas e aplicações inteligentes.
+
+* **Foco:** Databricks, PySpark, dbt, Snowflake, Python, SQL, Power BI e arquitetura orientada a dados.
