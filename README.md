@@ -33,7 +33,7 @@ I also bring a strong foundation in **software engineering & backend development
 ---
 
 ### 🚀 Featured Projects:
-* [LH Nautical Lakehouse Platform](https://github.com/iasminsantiago/lh-nautical-lakehouse-platform)End-to-end data platform built on **Databricks and Delta Lake**, featuring multi-hop architecture (Bronze, Silver, Gold), dbt transformations, predictive modeling, and an integrated RAG chatbot for automated insights.
+* [LH Nautical Lakehouse Platform](https://github.com/iasminsantiago/lh-nautical-lakehouse-platform) — End-to-end data platform built on **Databricks and Delta Lake**, featuring multi-hop architecture (Bronze, Silver, Gold), dbt transformations, predictive modeling, and an integrated RAG chatbot for automated insights.
 * [SGP_FullStack_TR](https://github.com/iasminsantiago/SGP_FullStack_TR) — Full-Stack Project Management System (Java, Spring Boot, JWT & React): End-to-end full-stack application featuring a protected REST API with Spring Security and JWT authentication, Swagger documentation, relational persistence (H2/MySQL), and a React frontend with dashboards (Chart.js) and project, task, and user management.
 * [TaskManager](https://github.com/iasminsantiago/TaskManager) — Back-End & REST API (Java, Spring Boot & Spring Data JPA): Backend REST API modeling users, projects, and tasks with entity relationships, JPA/Hibernate persistence, and configurable H2/MySQL database support.
 ---
