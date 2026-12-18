@@ -36,6 +36,7 @@ I also bring a strong foundation in **software engineering & backend development
 * [LH Nautical Lakehouse Platform](https://github.com/iasminsantiago/lh-nautical-lakehouse-platform) — End-to-end data platform built on **Databricks and Delta Lake**, featuring multi-hop architecture (Bronze, Silver, Gold), dbt transformations, predictive modeling, and an integrated RAG chatbot for automated insights.
 * [SGP_FullStack_TR](https://github.com/iasminsantiago/SGP_FullStack_TR) — **Full-Stack Project Management System (Java, Spring Boot, JWT & React)**; End-to-end full-stack application featuring a protected REST API with Spring Security and JWT authentication, Swagger documentation, relational persistence (H2/MySQL), and a React frontend with dashboards (Chart.js) and project, task, and user management.
 * [TaskManager](https://github.com/iasminsantiago/TaskManager) — **Back-End & REST API (Java, Spring Boot & Spring Data JPA)**; Backend REST API modeling users, projects, and tasks with entity relationships, JPA/Hibernate persistence, and configurable H2/MySQL database support.
+* [Pixel Chatbot](https://github.com/iasminsantiago/pixel-chatbot) — **AI Chatbot & API (Python, FastAPI & Google Gemini)**; Web application integrating the official `google-genai` SDK with a lightweight HTML, CSS, and JavaScript interface served by the API itself, featuring in-memory session history (`session_id`), interactive Swagger docs (`/docs`), and live deployment on Render ([Live Demo](https://pixel-chatbot-dhgw.onrender.com/)).
 ---
 
 ### 🌐 Sobre mim (PT-BR)
