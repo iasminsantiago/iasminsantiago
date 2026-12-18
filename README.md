@@ -1,26 +1,26 @@
 # Hi there, I'm Iasmin Santiago 👋
 
-Analytics & Data Engineer focused on **modern Lakehouse architectures, data pipelines, and AI/GenAI solutions**. I specialize in bridging infrastructure and business value using **Databricks, Delta Lake, PySpark, SQL, dbt, and Power BI**, transforming raw data into reliable, production-ready assets.
+Analytics & Data Engineer with a software engineering and API mindset, focused on **modern Lakehouse architectures, data pipelines, API-driven services, and AI/GenAI solutions**. I bridge data infrastructure, application contracts, and business value using **Databricks, Delta Lake, PySpark, SQL, dbt, and Power BI**, alongside backend services built with **Python (FastAPI) and Java (Spring Boot).**
 
-I also bring a strong foundation in **software engineering & backend development** (Python, Java, Spring Boot, APIs), which gives me a deep understanding of how data flows from source systems to analytical platforms and AI applications (such as RAG systems).
+Whether ingesting operational data through APIs, modeling dimensional layers for analytics, or serving LLM-powered applications, I care about reliability, clear boundaries, and maintainable code from source systems to end users.
 
 ---
 
 ### 💻 Back-End & Software Engineering Focus
 
-* **System Integration:** Understanding of the complete data lifecycle—from source database design and backend application logic to analytical pipelines and downstream consumption.
-* **APIs & Development:** Experience building robust backend solutions and CRUD APIs using **Java, Spring Boot, and Python**, ensuring clean architecture, proper type hinting, and maintainable code.
-* **Reliability & Automation:** Applying software engineering best practices to data engineering, including version control (Git), automated deployments (CI/CD), and infrastructure management.
+* **APIs & Service Boundaries:** Building REST APIs and web services with **Python (FastAPI) and Java (Spring Boot)** — handling session state, authentication (JWT), OpenAPI/Swagger contracts, and cloud deployment.
+* **Lakehouse & Analytics Engineering:** Designing multi-hop pipelines, dimensional models, and transformation layers that turn raw records into trusted analytical assets.
+* **End-to-End Flow:** Connecting transactional backends, ingestion jobs, warehouses, and BI/AI consumers so schemas, errors, and latency stay predictable across the stack.
 
 ---
 
 ### 🛠️ Core Stack & Technologies
 
 * **Data Engineering & Lakehouse:** Databricks, Delta Lake, PySpark, Snowflake, dbt, Airflow, ETL/ELT pipelines.
-* **Languages & Databases:** Python, SQL, Java (Spring Boot, Maven, H2), PostgreSQL, MySQL.
-* **BI & Analytics:** Power BI, Data Modeling (Dimensional Modeling / Star Schema).
-* **AI & GenAI:** Large Language Models (LLMs), RAG (Retrieval-Augmented Generation), LangChain/MCPs.
-* **DevOps & Tools:** Git, GitHub, GitHub Actions, Docker, VS Code, Linux.
+* **Languages & Databases:** Python (FastAPI), SQL, Java (Spring Boot, Spring Data JPA, Spring Security/JWT, Swagger/OpenAPI), REST APIs.
+* **BI & Analytics:** Power BI, Data Modeling (Dimensional Modeling / Star Schema), Analytics Engineering.
+* **AI & GenAI:** Large Language Models (LLMs), Google Gemini API, RAG (Retrieval-Augmented Generation), LangChain/MCPs.
+* **DevOps & Tools:** Git, GitHub, Render, VS Code.
 
 ---
 
@@ -41,8 +41,8 @@ I also bring a strong foundation in **software engineering & backend development
 
 ### 🌐 Sobre mim (PT-BR)
 
-Olá! Sou **Iasmin Santiago**, Engenheira de Dados e Analytics focada em **arquiteturas Lakehouse modernas, pipelines de dados e soluções de IA/GenAI**. 
+Olá! Sou **Iasmin Santiago**, Engenheira de Dados e Analytics com mentalidade de engenharia de software e APIs, focada em **arquiteturas Lakehouse modernas, pipelines de dados, serviços orientados a API e soluções de IA/GenAI**. 
 
-Possuo sólida base em **engenharia de software e desenvolvimento backend** (Python, Java, Spring Boot, APIs), o que me proporciona uma visão profunda de como os dados fluem desde os sistemas de origem até plataformas analíticas e aplicações inteligentes.
+Conecto infraestrutura de dados, contratos de aplicação e valor de negócio usando **Databricks, Delta Lake, PySpark, SQL, dbt e Power BI**, junto com serviços de back-end em **Python (FastAPI) e Java (Spring Boot)**. Gosto de cuidar do fluxo completo — da ingestão e modelagem dimensional até APIs, autenticação, documentação e deploy — para que esquemas, erros e latência continuem previsíveis de ponta a ponta.
 
-* **Foco:** Databricks, PySpark, dbt, Snowflake, Python, SQL, Power BI e arquitetura orientada a dados.
+- **Foco**: Lakehouse, Databricks, PySpark, dbt, Snowflake, Python (FastAPI), Java (Spring Boot), SQL, APIs REST e Power BI.
